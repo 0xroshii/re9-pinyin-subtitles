@@ -2,6 +2,8 @@
 
 Learn Mandarin while playing **Resident Evil Requiem** with real tone-mark Pinyin subtitles stacked with English and/or Hanzi. Works on **Windows** and **SteamOS** (Steam Deck, Legion Go S and other x86-64 Linux PCs).
 
+**Status:** built and checked against the real game's text and fonts, and installed on a Legion Go S (SteamOS). It has not been confirmed on screen yet, and `windows.bat` has not been run on a Windows PC. Reports are welcome.
+
 ## Features
 
 - **Real Pinyin tone marks** in the game's own Chinese font
