@@ -1,0 +1,22 @@
+# Extracted game files and everything built from them: never commit
+.cache/
+dist/
+natives/
+*.pak
+*.msg
+*.msg.*
+*.oft
+*.oft.*
+*.fslt.*
+*.ttf
+*.otf
+*.ttc
+*.zip
+*.dll
+fonts/
+
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store

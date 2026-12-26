@@ -1,0 +1,4 @@
+jieba>=0.42.1
+pypinyin>=0.51.0
+fonttools>=4.50
+zstandard>=0.22; python_version < "3.14"
