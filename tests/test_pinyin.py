@@ -12,6 +12,7 @@ from pinyin_text import expected_tags, stack, tags, wrap
     ("不对，不去，不来。", "bú duì, bú qù, bù lái."),
     ("一个，一样，一起，一天", "yígè, yíyàng, yìqǐ, yìtiān"),
     ("第一，星期一", "dìyī, xīngqīyī"),
+    ("第五百一十七页", "dì wǔbǎi yīshíqī yè"),
     ("看一看", "kànyikàn"),
     # erhua
     ("这儿，哪儿，等一会儿", "zhèr, nǎr, děng yíhuìr"),
