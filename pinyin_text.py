@@ -5,6 +5,8 @@ import logging
 import re
 import warnings
 
+from readings import fix_readings
+
 CJK_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff]")
 # Every <...> tag and {...} placeholder is copied through untouched
 TAG_RE = re.compile(r"<[^<>\r\n]+>|\{[^{}\r\n]*\}")
@@ -82,13 +84,14 @@ class PinyinConverter:
         syllables = [s for token in tokens for s in self._read(token)]
         if len(syllables) != len(run):
             raise ValueError(f"syllable count mismatch in {run!r}")
-        original = list(syllables)
         position = 0
         for number, token in enumerate(tokens):
             previous = tokens[number - 1] if number else ""
             following = tokens[number + 1] if number + 1 < len(tokens) else ""
             self._fix_particles(token, previous, following, syllables, position)
             position += len(token)
+        fix_readings(run, syllables)
+        original = list(syllables)
         position = 0
         out = []
         for token in tokens:
